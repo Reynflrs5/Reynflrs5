@@ -1,7 +1,7 @@
 <!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4d3cb1ee-f5ac-48f4-a5a0-ccd6c09ea09c" alt="REYN. Full Stack Developer and IT Student" width="100%" />
+  <img src="./banner.svg" alt="REYN. Full Stack Developer and IT Student" width="100%" />
 </p>
 
 <h3 align="center">
@@ -115,7 +115,7 @@
 <h3>05 &nbsp;/&nbsp; CONTRIBUTION ACTIVITY</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Reynflrs5&bg_color=0D0D0D&color=E8E8E8&line=C0C0C0&point=FFFFFF&area=true&area_color=8A8A8A&hide_border=true" width="100%" />
+  <img src="https://ghchart.rshah.org/C0C0C0/Reynflrs5" alt="Contribution heatmap" width="100%" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
