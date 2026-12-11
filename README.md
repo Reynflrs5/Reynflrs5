@@ -89,29 +89,44 @@ const reyn = {
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:2A2A2A,100:0D0D0D&height=46&section=header&text=03%20%2F%20TECH%20STACK&fontColor=E8E8E8&fontSize=16&fontAlign=8&fontAlignY=52&animation=fadeIn" width="100%" />
 
+<p align="center">
+  <sub>The tools, frameworks, and platforms I reach for, across the front end, back end, infrastructure, and AI.</sub>
+</p>
+
 <table width="100%">
   <tr>
     <td width="22%" valign="middle">
-      <samp><b>LANGUAGES</b></samp>
+      <samp><b>FRONTEND</b></samp>
     </td>
     <td width="78%" valign="middle">
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite&theme=dark" /><br/>
+      <img src="https://img.shields.io/badge/React_Native-0D0D0D?style=flat-square&logo=react&logoColor=C0C0C0&labelColor=1A1A1A&color=2A2A2A" />
     </td>
   </tr>
   <tr>
     <td valign="middle">
-      <samp><b>FRAMEWORKS</b></samp>
+      <samp><b>BACKEND</b></samp>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=react&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,php,mysql,postgres&theme=dark" />
     </td>
   </tr>
   <tr>
     <td valign="middle">
-      <samp><b>TOOLS</b></samp>
+      <samp><b>DEVELOPER TOOLS</b></samp>
     </td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=git,figma,vscode&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle">
+      <samp><b>AI TOOLS</b></samp>
+    </td>
+    <td valign="middle">
+      <img src="https://img.shields.io/badge/ChatGPT-0D0D0D?style=for-the-badge&logo=openai&logoColor=E8E8E8&labelColor=1A1A1A&color=2A2A2A" />
+      <img src="https://img.shields.io/badge/Claude-0D0D0D?style=for-the-badge&logo=anthropic&logoColor=E8E8E8&labelColor=1A1A1A&color=2A2A2A" />
+      <img src="https://img.shields.io/badge/Gemini-0D0D0D?style=for-the-badge&logo=googlegemini&logoColor=E8E8E8&labelColor=1A1A1A&color=2A2A2A" />
     </td>
   </tr>
 </table>
