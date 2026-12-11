@@ -27,7 +27,7 @@
 <h3>01 &nbsp;/&nbsp; CONTRIBUTIONS</h3>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/C0C0C0/Reynflrs5" alt="Reyn's GitHub contribution heatmap" width="100%" />
+  <img src="https://raw.githubusercontent.com/Reynflrs5/Reynflrs5/output/snake.svg" alt="Reyn's real GitHub contributions" width="100%" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
