@@ -22,9 +22,19 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
 
+<!-- ================= CONTRIBUTIONS ================= -->
+
+<h3>01 &nbsp;/&nbsp; CONTRIBUTIONS</h3>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/C0C0C0/Reynflrs5" alt="Reyn's GitHub contribution heatmap" width="100%" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
+
 <!-- ================= ABOUT ME ================= -->
 
-<h3>01 &nbsp;/&nbsp; ABOUT ME</h3>
+<h3>02 &nbsp;/&nbsp; ABOUT ME</h3>
 
 <p>
   I'm <b>Reyn</b>, an aspiring developer passionate about building modern web applications, exploring technology, and creating digital experiences.
@@ -52,7 +62,7 @@
 
 <!-- ================= TECH STACK ================= -->
 
-<h3>02 &nbsp;/&nbsp; TECH STACK</h3>
+<h3>03 &nbsp;/&nbsp; TECH STACK</h3>
 
 <p><samp>LANGUAGES &amp; FRAMEWORKS</samp></p>
 
