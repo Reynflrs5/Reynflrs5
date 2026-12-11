@@ -1,7 +1,7 @@
 <!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img src="./banner.svg" alt="REYN. Full Stack Developer and IT Student" width="100%" />
+  <img src="https://github.com/user-attachments/assets/4d3cb1ee-f5ac-48f4-a5a0-ccd6c09ea09c" alt="REYN. Full Stack Developer and IT Student" width="100%" />
 </p>
 
 <h3 align="center">
@@ -67,68 +67,6 @@
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
-
-<!-- ================= PROJECTS ================= -->
-
-<h3>03 &nbsp;/&nbsp; SELECTED PROJECTS</h3>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⬛ LearnNetServ</h3>
-      <p>A learning platform focused on networking and technology.</p>
-      <img src="https://img.shields.io/badge/REACT.JS-0D0D0D?style=flat-square&logo=react&logoColor=C0C0C0&labelColor=1A1A1A&color=C0C0C0" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>⬛ Car Rental System</h3>
-      <p>A project focused on car rental management.</p>
-      <img src="https://img.shields.io/badge/TYPESCRIPT-0D0D0D?style=flat-square&logo=typescript&logoColor=C0C0C0&labelColor=1A1A1A&color=C0C0C0" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/Reynflrs5?tab=repositories">
-    <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-E8E8E8?style=for-the-badge&logo=github&logoColor=0D0D0D" />
-  </a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
-
-<!-- ================= GITHUB STATS ================= -->
-
-<h3>04 &nbsp;/&nbsp; GITHUB STATISTICS</h3>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Reynflrs5&show_icons=true&bg_color=0D0D0D&border_color=3A3A3A&title_color=E8E8E8&text_color=9A9A9A&icon_color=C0C0C0&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reynflrs5&layout=compact&bg_color=0D0D0D&border_color=3A3A3A&title_color=E8E8E8&text_color=9A9A9A" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Reynflrs5&background=0D0D0D&stroke=3A3A3A&ring=C0C0C0&fire=E8E8E8&currStreakLabel=E8E8E8&sideLabels=9A9A9A&currStreakNum=FFFFFF&sideNums=E8E8E8&dates=777777&border=3A3A3A" width="80%" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
-
-<!-- ================= CONTRIBUTIONS ================= -->
-
-<h3>05 &nbsp;/&nbsp; CONTRIBUTION ACTIVITY</h3>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/C0C0C0/Reynflrs5" alt="Contribution heatmap" width="100%" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
-
-<!-- ================= CONNECT ================= -->
-
-<h3>06 &nbsp;/&nbsp; CONNECT WITH ME</h3>
-
-<p align="left">
-  <a href="https://github.com/Reynflrs5">
-    <img src="https://img.shields.io/badge/GITHUB-E8E8E8?style=for-the-badge&logo=github&logoColor=0D0D0D" />
-  </a>
-</p>
 
 <!-- ================= FOOTER ================= -->
 
