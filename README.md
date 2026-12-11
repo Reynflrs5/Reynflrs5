@@ -4,12 +4,8 @@
   <img src="https://github.com/user-attachments/assets/4d3cb1ee-f5ac-48f4-a5a0-ccd6c09ea09c" alt="REYN. Full Stack Developer and IT Student" width="100%" />
 </p>
 
-<h3 align="center">
-  <samp>HELLO, WORLD. WELCOME TO MY GITHUB.</samp>
-</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=C0C0C0&center=true&vCenter=true&width=500&lines=Building+digital+experiences.;Learning+and+creating+every+day.;Turning+ideas+into+reality." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=C0C0C0&center=true&vCenter=true&width=520&lines=HELLO%2C+WORLD.+WELCOME+TO+MY+GITHUB.;Building+digital+experiences.;Learning+and+creating+every+day.;Turning+ideas+into+reality." />
 </p>
 
 <p align="center">
@@ -20,99 +16,137 @@
   <img src="https://img.shields.io/badge/FOCUS-FULL_STACK-0D0D0D?style=for-the-badge&logo=react&logoColor=C0C0C0&labelColor=1A1A1A&color=8A8A8A" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
+<br/>
 
-<!-- ================= CONTRIBUTIONS ================= -->
+<!-- ================= 01 ABOUT ================= -->
 
-<h3>01 &nbsp;/&nbsp; CONTRIBUTIONS</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:2A2A2A,100:0D0D0D&height=46&section=header&text=01%20%2F%20ABOUT%20ME&fontColor=E8E8E8&fontSize=16&fontAlign=8&fontAlignY=52&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Reynflrs5/Reynflrs5/output/snake.svg" alt="Reyn's real GitHub contributions" width="100%" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
-
-<!-- ================= ABOUT ME ================= -->
-
-<h3>02 &nbsp;/&nbsp; ABOUT ME</h3>
-
-<p>
-  I'm <b>Reyn</b>, an aspiring developer passionate about building modern web applications, exploring technology, and creating digital experiences.
+  <sub>I'm <b>Reyn</b>, an aspiring developer passionate about building modern web applications,<br/>exploring technology, and creating digital experiences.</sub>
 </p>
 
 ```js
 const reyn = {
-  role:      "Full Stack Developer in the making",
-  status:    "IT Student / always learning",
-  building:  ["modern web apps", "functional + creative projects"],
+  role:       "Full Stack Developer in the making",
+  status:     "IT Student",
   experience: "React.js",
-  interests: ["Full Stack Development", "Networking", "New Technologies"],
-  motto:     "Code. Create. Learn. Repeat."
+  interests:  ["Full Stack Development", "Networking", "New Technologies"],
+  building:   "functional + creative applications",
+  motto:      "Code. Create. Learn. Repeat."
 };
 ```
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <samp>[ 01 ] LEARNING</samp><br/>
-      <sub>Sharpening my development skills every single day.</sub>
+    <td width="33%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/01-LEARNING-0D0D0D?style=for-the-badge&labelColor=1A1A1A&color=C0C0C0" /><br/><br/>
+      <sub>Sharpening my development<br/>skills every single day.</sub>
     </td>
-    <td width="50%" valign="top">
-      <samp>[ 02 ] INTERESTS</samp><br/>
-      <sub>Full stack development and networking.</sub>
+    <td width="33%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/02-BUILDING-0D0D0D?style=for-the-badge&labelColor=1A1A1A&color=A0A0A0" /><br/><br/>
+      <sub>Functional and creative<br/>web applications.</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <samp>[ 03 ] EXPERIENCE</samp><br/>
-      <sub>Hands-on with React.js projects.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <samp>[ 04 ] PASSION</samp><br/>
-      <sub>Creating functional and creative applications.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <samp>[ 05 ] ALWAYS EXPLORING</samp><br/>
-      <sub>New technologies, new tools, new ways to build.</sub>
+    <td width="33%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/03-EXPLORING-0D0D0D?style=for-the-badge&labelColor=1A1A1A&color=6A6A6A" /><br/><br/>
+      <sub>New technologies, new tools,<br/>new ways to build.</sub>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
+<br/>
 
-<!-- ================= TECH STACK ================= -->
+<!-- ================= 02 FOCUS ================= -->
 
-<h3>03 &nbsp;/&nbsp; TECH STACK</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:2A2A2A,100:0D0D0D&height=46&section=header&text=02%20%2F%20WHAT%20I%20DO&fontColor=E8E8E8&fontSize=16&fontAlign=8&fontAlignY=52&animation=fadeIn" width="100%" />
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
-      <samp><b>LANGUAGES &amp; FRAMEWORKS</b></samp>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" />
-      <br/><br/>
-      <img src="https://img.shields.io/badge/HTML-0D0D0D?style=flat-square&labelColor=0D0D0D&color=2A2A2A" />
-      <img src="https://img.shields.io/badge/CSS-0D0D0D?style=flat-square&labelColor=0D0D0D&color=2A2A2A" />
-      <img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&labelColor=0D0D0D&color=2A2A2A" />
-      <img src="https://img.shields.io/badge/TypeScript-0D0D0D?style=flat-square&labelColor=0D0D0D&color=2A2A2A" />
-      <img src="https://img.shields.io/badge/React-0D0D0D?style=flat-square&labelColor=0D0D0D&color=2A2A2A" />
+    <td width="50%" valign="top">
+      <samp><b>&gt; FRONTEND</b></samp><br/>
+      <sub>Clean, responsive interfaces built with React.js, HTML, CSS and JavaScript.</sub>
     </td>
-    <td width="50%" align="center" valign="top">
-      <samp><b>TOOLS &amp; ENVIRONMENT</b></samp>
-      <br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Git-0D0D0D?style=flat-square&labelColor=0D0D0D&color=2A2A2A" />
-      <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=flat-square&labelColor=0D0D0D&color=2A2A2A" />
-      <img src="https://img.shields.io/badge/VS_Code-0D0D0D?style=flat-square&labelColor=0D0D0D&color=2A2A2A" />
-      <img src="https://img.shields.io/badge/Figma-0D0D0D?style=flat-square&labelColor=0D0D0D&color=2A2A2A" />
+    <td width="50%" valign="top">
+      <samp><b>&gt; FULL STACK</b></samp><br/>
+      <sub>Connecting interfaces to real functionality, from idea to working app.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <samp><b>&gt; NETWORKING</b></samp><br/>
+      <sub>Curious about how systems connect and communicate.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <samp><b>&gt; DESIGN</b></samp><br/>
+      <sub>Planning and prototyping interfaces in Figma before writing code.</sub>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
+<br/>
+
+<!-- ================= 03 TECH STACK ================= -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:2A2A2A,100:0D0D0D&height=46&section=header&text=03%20%2F%20TECH%20STACK&fontColor=E8E8E8&fontSize=16&fontAlign=8&fontAlignY=52&animation=fadeIn" width="100%" />
+
+<table width="100%">
+  <tr>
+    <td width="22%" valign="middle">
+      <samp><b>LANGUAGES</b></samp>
+    </td>
+    <td width="78%" valign="middle">
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle">
+      <samp><b>FRAMEWORKS</b></samp>
+    </td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=react&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle">
+      <samp><b>TOOLS</b></samp>
+    </td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ================= 04 CURRENTLY ================= -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:2A2A2A,100:0D0D0D&height=46&section=header&text=04%20%2F%20CURRENTLY&fontColor=E8E8E8&fontSize=16&fontAlign=8&fontAlignY=52&animation=fadeIn" width="100%" />
+
+```bash
+$ whoami
+  reyn
+
+$ status --now
+  [x] learning      full stack development
+  [x] building      modern web applications
+  [x] exploring     new technologies
+  [x] sharpening    React.js and TypeScript
+```
+
+<br/>
+
+<!-- ================= 05 CONNECT ================= -->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:2A2A2A,100:0D0D0D&height=46&section=header&text=05%20%2F%20CONNECT&fontColor=E8E8E8&fontSize=16&fontAlign=8&fontAlignY=52&animation=fadeIn" width="100%" />
+
+<p align="center">
+  <a href="https://github.com/Reynflrs5">
+    <img src="https://img.shields.io/badge/GITHUB-Reynflrs5-0D0D0D?style=for-the-badge&logo=github&logoColor=E8E8E8&labelColor=1A1A1A&color=2A2A2A" />
+  </a>
+  <a href="mailto:fjashleyrain@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-0D0D0D?style=for-the-badge&logo=gmail&logoColor=E8E8E8&labelColor=1A1A1A&color=2A2A2A" />
+  </a>
+</p>
 
 <!-- ================= FOOTER ================= -->
 
