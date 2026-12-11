@@ -1,7 +1,7 @@
 <!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,35:5A5A5A,50:E8E8E8,65:5A5A5A,100:0D0D0D&height=220&section=header&text=REYN.&fontSize=80&fontColor=0D0D0D&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20%7C%20IT%20STUDENT&descSize=14&descColor=0D0D0D&descAlignY=58&animation=fadeIn" width="100%" />
+  <img src="./banner.svg" alt="REYN. Full Stack Developer and IT Student" width="100%" />
 </p>
 
 <h3 align="center">
@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/GITHUB-0D0D0D?style=for-the-badge&logo=github&logoColor=E8E8E8&labelColor=0D0D0D&color=2A2A2A" />
   </a>
   <img src="https://img.shields.io/badge/STATUS-LEARNING-0D0D0D?style=for-the-badge&logo=codeigniter&logoColor=C0C0C0&labelColor=1A1A1A&color=C0C0C0" />
-  <img src="https://img.shields.io/badge/FOCUS-FRONTEND-0D0D0D?style=for-the-badge&logo=react&logoColor=C0C0C0&labelColor=1A1A1A&color=8A8A8A" />
+  <img src="https://img.shields.io/badge/FOCUS-FULL_STACK-0D0D0D?style=for-the-badge&logo=react&logoColor=C0C0C0&labelColor=1A1A1A&color=8A8A8A" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:C0C0C0,100:0D0D0D&height=2&section=header" width="100%" />
@@ -35,7 +35,7 @@
     <td>▪️ &nbsp;Currently learning and sharpening my development skills</td>
   </tr>
   <tr>
-    <td>▪️ &nbsp;Interested in frontend development and networking</td>
+    <td>▪️ &nbsp;Interested in full stack development and networking</td>
   </tr>
   <tr>
     <td>▪️ &nbsp;Experienced with React.js projects</td>
